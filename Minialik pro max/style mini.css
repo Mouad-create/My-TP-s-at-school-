@@ -2,45 +2,72 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: rgb(250, 250, 250);
-}
-nav {
-    background-color: #8b026e;
-    padding: 0;
-    margin: 0px;
-    display: flex;
-    align-items: center;
-    box-shadow: 0 2px 20px #8b026e;
+    background-color: rgba(216, 183, 218, 0.185);
 }
 .logox {
     width: 80px;
     display: block;
     margin: 0 30px 0 30px;
 }
-.lien {
-    padding: 7px;
-    text-decoration: none;
-    justify-content: center;
+nav {
+    display: flex;
+    justify-content: space-between;  
+    padding: 10px 40px;
+    background: linear-gradient(135deg, #6b295a, #8b026e); /* Un dégradé plus profond et moderne */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.678); /* Ombre douce sous la nav */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.lienlogo {
+    display: flex;
     align-items: center;
-    margin: 15px;
-    font-size: 15px;
+}
+.lienx {
+    display: flex;
+    align-items: center;
+}
+/* Style des liens de navigation */
+.lien {
+    padding: 10px 20px;
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 14px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    /*transition: all 0.5s ease;*/
-    color: #f4f4f4;
+    font-weight: 600;
+    color: #ffffff;
+    border-radius: 30px; /* Bords complètement arrondis pour un effet pilule moderne */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Bordure fine style "glass" */
+    background: rgba(255, 255, 255, 0.05); /* Fond très légèrement transparent */
+    backdrop-filter: blur(5px);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1); /* Transition plus douce */
 }
+
+/* Effet au survol (Hover) */
 .lien:hover {
-    font-weight: bold;
-    
+    transform: translateY(-2px); /* Léger effet de soulèvement vers le haut */
+    background: rgba(255, 255, 255, 0.2); /* Éclaircissement du fond */
+    color: #fff;
+    box-shadow: 0 8px 25px rgba(246, 146, 251, 0.527); /* Ombre lumineuse diffuse */
+    border-color: #f592fb; /* Ton accent orangé lors du survol */
 }
-.icon-link {
-    margin: 5px;
-    color: #f4f4f4;
-    
-}
+
+/* Conteneur des icônes à droite (Recherche, Compte, Panier) */
 .icons {
-    float: right;
-    color: #f4f4f4;
-    margin: 0 0px 0 30px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.icon-link {
+    color: #ffffff;
+    font-size: 18px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.icon-link:hover {
+    color: #f592fb; /* Changement de couleur au survol pour rappeler les boutons */
+    transform: scale(1.1);
 }
 header {
     display: flex;
@@ -82,27 +109,49 @@ header {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     text-align: left;
 }
-.sections{
-    display: flex;
+/* Conteneur principal global */
+.advantages-section {
+    display: grid;
+    /* Crée 4 colonnes égales sur grand écran, s'adapte automatiquement sur petit écran */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px; /* Espace régulier entre les cartes */
+    max-width: 1200px;
     margin: 60px auto;
-    font-weight: bold;
-    border: 2px;
+    padding: 0 20px;
+    box-sizing: border-box;
 }
-.sectionsx{
-    margin: 20px 10px 20px;
-    padding: 10px;
-    color: #8b026e;
-    border: 2px solid #8b026d8a;
-    border-radius: 20px;
-    background-color: #ffb9f059;
-    box-shadow: 3px 3px 10px #f862d8c9;
-    text-align: center;
-    transition: all 0.2s ease;
-}
-.sectionsx:hover {
-    box-shadow: 10px 10px 10px #f862d8c9;
 
+/* Style de chaque carte individuelle */
+.advantage-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; /* Espace entre l'icône verte et le texte */
+    padding: 20px 15px;
+    color: #8b026e;
+    background-color: #fda1ea; /* Votre couleur de fond actuelle #fba1ea */
+    border: 2px solid #8b026e;
+    border-radius: 20px;
+    box-shadow: 3px 3px 10px #fda1ea;
+    text-align: center;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+
+/* Style de l'icône check en vert */
+.advantage-card i {
+    color: #00b050; /* Vert vif pour le check de validation */
+    font-size: 1.1rem;
+    flex-shrink: 0; /* Empêche l'icône de se déformer */
+}
+
+/* Effet au survol modernisé */
+.advantage-card:hover {
+    transform: translateY(-4px); /* Léger soulèvement moderne */
+    box-shadow: 0 10px 20px #fda1ea;
+}
+
 .acheter {
     background-color: #ffffff;
     color: #8b026e;
@@ -161,8 +210,7 @@ header {
 }
 .prd:hover {
     box-shadow: 0 2px 20px #f862d8;
-    padding: 20px;
-
+    transform: scale(1.05);
 }
 .prd img{
     width: 100%;
@@ -190,7 +238,7 @@ header {
     flex-direction: column;
     align-items: center;
     text-align: center;
-    
+    transition: all 0.5s ease;
 
 }
 .afficher {

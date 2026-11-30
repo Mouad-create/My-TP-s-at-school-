@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LES TONERS | MINIALIK PRO MAX</title>
+    <link rel="stylesheet" href="style mini.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgba(216, 183, 218, 0.185);
+}
+.logox {
+    width: 80px;
+    display: block;
+    margin: 0 30px 0 30px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;  
+    padding: 10px 40px;
+    background: linear-gradient(135deg, #6b295a, #8b026e); /* Un dégradé plus profond et moderne */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.678); /* Ombre douce sous la nav */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.lienlogo {
+    display: flex;
+    align-items: center;
+}
+.lienx {
+    display: flex;
+    align-items: center;
+}
+/* Style des liens de navigation */
+.lien {
+    padding: 10px 20px;
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    color: #ffffff;
+    border-radius: 30px; /* Bords complètement arrondis pour un effet pilule moderne */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Bordure fine style "glass" */
+    background: rgba(255, 255, 255, 0.05); /* Fond très légèrement transparent */
+    backdrop-filter: blur(5px);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1); /* Transition plus douce */
+}
+
+/* Effet au survol (Hover) */
+.lien:hover {
+    transform: translateY(-2px); /* Léger effet de soulèvement vers le haut */
+    background: rgba(255, 255, 255, 0.2); /* Éclaircissement du fond */
+    color: #fff;
+    box-shadow: 0 8px 25px rgba(246, 146, 251, 0.527); /* Ombre lumineuse diffuse */
+    border-color: #f592fb; /* Ton accent orangé lors du survol */
+}
+
+/* Conteneur des icônes à droite (Recherche, Compte, Panier) */
+.icons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.icon-link {
+    color: #ffffff;
+    font-size: 18px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.icon-link:hover {
+    color: #f592fb; /* Changement de couleur au survol pour rappeler les boutons */
+    transform: scale(1.1);
+}
+.gel {
+    margin: 20px;
+    display: flex;  
+    flex-direction: column; 
+    justify-content: center; 
+}
+.gel h2 {
+    color: #8b026e;
+    font-weight: bold;
+    text-shadow: 2px 2px 0px #f862d8;
+    font-size: 60px;
+    margin: 50px 0 20px 30px;
+}
+.gel h4 {
+    color: #acacac;
+    font-weight: bold;
+    margin: 0 0 0 30px;
+}
+.product-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 20px auto;
+    flex-wrap: wrap;
+}
+.prd {
+    border-radius: 20px;
+    margin: 20px auto;
+    border: 5px solid #ffffff;
+    background-color: #fcf4ec; /* Couleur de fond douce style crème/beige clair */
+    padding: 15px;
+    width: 23%; /* Permet d'en afficher 4 côte à côte */
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.5s ease;
+
+}
+.prd:hover {
+    box-shadow: 0 2px 20px #f862d8;
+    transform: scale(1.05);
+
+}
+.prd img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+.prd h3 {
+    font-size: 0.95rem;
+    color: #2c2c2c;
+    margin: 10px 0;
+    font-weight: 600;
+    line-height: 1.3;
+}
+.prd p{
+    font-size: 15px;
+    font-weight: bold;
+    color: #2c2c2c;
+    margin-top: auto;
+}
+.secaff {
+    margin: 40px auto;
+    padding: 40px auto;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    
+
+}
+.afficher {
+    background-color: #8b026e;
+    color: #ffffff;
+    border-radius: 15px;
+    padding: 18px 30px;
+    width: auto;
+    display: inline-block;
+    border: none;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+.afficher:hover {
+    box-shadow: 0 2px 20px #f862d8;
+
+}
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="lienlogo">
+            <a href="minialik.html" ><img src="../ARF.png" class="logox"alt="MINIALIK PROX MAX"></a>
+        </div>
+        <div class="lienx">
+            <a href="../minialik.html" class="lien">ACCEUIL</a>
+            <a href="../Les gels/les gels.html" class="lien">Les Gels nettoyants</a>
+            <a href="../les serums/serum.html" class="lien">Les Serums</a>
+            <a href="les toners/les toners.html" class="lien">Les Toners</a>
+            <a href="../les ecran.html" class="lien">Les ecrans/ Les crèmes et les masques</a>
+            <a href="../contact.html" class="lien">Contact</a>
+        </div>
+        <div class="icons">
+            <a href="#" class="icon-link" title="Rechercher">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+            <a href="#" class="icon-link" title="Mon compte">
+                <i class="fa-regular fa-user"></i>
+            </a>
+            <a href="#" class="icon-link" title="Panier">
+                <i class="fa-solid fa-bag-shopping"></i>
+            </a>
+        </div>
+    </nav>
+    <!---------------------------------------------PRODUCT PAGE------------------------------->
+    <article >
+        <section style="display: flex;">
+            <div class="gel">
+                <h2>Les Toners</h2>
+                <h4>Découvrez notre sélection de toners efficaces qui nettoient en douceur, apaisent la peau et optimisent l’absorption des sérums et crèmes pour une routine skincare complète et performante.</h4>
+            </div>
+            <img src="https://minialik.ma/cdn/shop/collections/9AB72CDD-ED84-40DD-BD55-ABE3A6017A03.png?v=1777389161&width=750" alt="serums" style="width: 50%; max-width: 600px; 
+            height: auto; display: block; margin: 30px; border-radius: 15px; box-shadow: 0px 0px 20px #f862d8c9; transition: all 0.5s ease; ">
+        </section>
+
+        <section class="product-grid">
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/IMG-9672.png?v=1791566680&width=713" alt="product 1">
+                <h3>Rapid Hypochlorous Acid Rescue Mist</h3>
+                <p>Dh 270.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/C9613A0C-1D86-4A2F-A066-46584A71F4C6.png?v=1784915145&width=713" alt="product 2">
+                <h3>COSRX The 6 Peptide Skin Booster Serum</h3>
+                <p>Dh 270.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/IMG-5939.png?v=1783359881&width=713" alt="product 3">
+                <h3>AXIS-Y Daily Purifying Treatment Toner</h3>
+                <p>Dh 250.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/62258D57-0516-4B82-A96C-1B6DC41DE9D4.png?v=1783359755&width=713" alt="product 4">
+                <h3>A’pieu Mint Scalp Hair Vinegar</h3>
+                <p>Dh 190.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/2F43F41B-8291-4783-9801-18EEECF426DE.png?v=1781804358&width=713" alt="product 5">
+                <h3>Medicube Zero Pore Pad Mild</h3>
+                <p>Dh 280.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/DB784F1B-9C19-4A2D-B2DC-CA999079F293.png?v=1780423213&width=713" alt="product 6">
+                <h3>Dr.Althea 345 Relief Cream Mist 100ml</h3>
+                <p>Dh 270.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/63D67E19-4C6C-42AD-A6B4-0597D6C11D63.png?v=1793312844&width=713" alt="product 7">
+                <h3>Stridex Maximum Strength – 2% Salicylic Acid</h3>
+                <p>Dh 150.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/IMG-3761.png?v=1779124707&width=713" alt="product 8">
+                <h3>Wishful Eggplant Exfoliating Toner (AHA + BHA)</h3>
+                <p>Dh 240.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/209AC797-48A3-4B7B-81E4-F5ADAE2FF4F7.png?v=1779122572&width=713" alt="product 9">
+                <h3>Round Lab 1025 Dokdo Toner</h3>
+                <p>Dh 200.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/0E37DA63-F663-420B-ADE2-EE08625143B2.png?v=1779120880&width=713" alt="product 10">
+                <h3>Celimax AHA/BHA Pads</h3>
+                <p>Dh 230.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/481ED4B0-F1CD-4583-8D8C-835D4BE7F10B.png?v=1779120746&width=713" alt="product 11">
+                <h3>I’m From Rice Pads</h3>
+                <p>Dh 230.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/23276447-B079-4D96-9CC1-26B214914FBF.png?v=1777492852&width=713" alt="product 12">
+                <h3>Dr. Melaxin Rice Toner (Peel Shot Glow White Rice Toner)</h3>
+                <p>Dh 230.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/IMG-6155.png?v=1783969954&width=713" alt="product 13">
+                <h3>Medicube zero pore pad</h3>
+                <p>Dh 290.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/IMG-2911.png?v=1777382094&width=713" alt="product 14">
+                <h3>DR ALTHEA aqua marine jelly mist</h3>
+                <p>Dh 280.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/02337BB7-3B76-439C-97C9-16EC3E755BD9.png?v=1777316634&width=713" alt="product 15">
+                <h3>MEDICUBE KOJIC ACID TURMERIC RESURFACING TONER</h3>
+                <p>Dh 270.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/IMG-2922.png?v=1777383085&width=713" alt="product 16">
+                <h3>black rice toner imfrom</h3>
+                <p>Dh 260.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/5AAC1957-67A6-4E02-A111-26BC3D168631.png?v=1777317253&width=713" alt="product 17">
+                <h3>EQQUALBERRY, Toner Quotidien Swimming Pool, gentle exfoliating</h3>
+                <p>Dh 190.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/661403C8-AB64-49EB-AF49-F91AB1E842EF.png?v=1777383492&width=713" alt="product 18">
+                <h3>the ordinary glycolic acid exfoliating toner</h3>
+                <p>Dh 250.00 MAD</p>
+            </div>
+            <div class="prd">
+                <img src="https://minialik.ma/cdn/shop/files/IMG-8599.png?v=1789147106&width=713" alt="product 19">
+                <h3>IMFROM - Rice Toner</h3>
+                <p>Dh 250.00 MAD</p>
+            </div>
+        </section>
+    </article>
+    <footer style="padding: 30px 20px; border-top: 1px solid rgba(138, 0, 93, 0.1); text-align: center; background-color: rgba(255, 255, 255, 0.3); backdrop-filter: blur(5px); margin-top: auto;">
+        <p style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #666666; font-size: 0.85rem; line-height: 1.6; margin: 0;">
+            © 2026, Minialik Commerce électronique propulsé par Shopify 
+            <span style="margin: 0 8px; color: rgba(138, 0, 93, 0.3);">•</span>
+            <a href="" style="color: #8a005d; text-decoration: none; font-weight: 500; ">Politique de remboursement</a> 
+            <span style="margin: 0 8px; color: rgba(138, 0, 93, 0.3);">•</span>
+            <a href="" style="color: #8a005d; text-decoration: none; font-weight: 500;">Politique de confidentialité</a> 
+            <span style="margin: 0 8px; color: rgba(138, 0, 93, 0.3);">•</span>
+            <a href="" style="color: #8a005d; text-decoration: none; font-weight: 500;">Conditions d'utilisation</a>
+        </p>
+    </footer>
+
+    </body>
+</html>
+    
