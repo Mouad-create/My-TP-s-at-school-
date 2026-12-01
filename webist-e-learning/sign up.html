@@ -4,26 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WEBIST | Sign up</title>
-    <!-- Poppins -->
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-    <!-- science gothic -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
-    <!-- Saira -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
-    <!-- Varela Round -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Varela+Round&display=swap" rel="stylesheet">
-    <!-- Plus Jakarta Sans -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Saira:ital,wght@0,100..900;1,100..900&family=Science+Gothic:wght@100..900&family=Varela+Round&display=swap" rel="stylesheet">
+    <link href="https://googleapis.com" rel="stylesheet">
     <link rel="icon" type="image/png" href="icon.png">
     <style>
         body {
@@ -34,48 +17,46 @@
             text-align: center;
             font-weight: 700;
             font-family: "Poppins", sans-serif;
+            margin: 0;
+            padding: 20px 0;
         }
-        .cdre {
-            background-color: transparent; 
-            /* background: radial-gradient(45deg, #8A2BE2, #121531, #0f1c25); */
-        }
-        .cdre fieldset {
-            border-radius: 30px;
-            box-sizing: border-box;
+        .cdre img {
+            width: 90%;
+            max-width: 300px;
+            margin-bottom: 10px;
         }
         .cdre article {
             background: linear-gradient(145deg, #0f2a57 0%, #050e1d 100%);
             border-radius: 30px;
-            /* padding: 20px 80px; */
-            margin: 0% 32%;
+            width: 90%;
+            max-width: 450px;
+            margin: 0 auto;
             text-align: center;
+            box-sizing: border-box;
         }
-        .cdre img {
-            width: 30%;
-            text-align: center;
+        .cdre fieldset {
+            border-radius: 30px;
+            box-sizing: border-box;
+            padding: 20px;
         }
         .cdre div {
             text-align: left;
-            padding: 10% auto;
-            margin: 10% 7%;
-            font-weight: 20%;
+            margin: 20px 5%;
         }
         .cdre button {
             border-radius: 20px;
-            padding: 10px 15px;
+            padding: 10px 20px;
             text-align: center;
             font-weight: bold;
             font-size: 15px;
             font-family: "Plus Jakarta Sans", sans-serif;
             color: #ffff;
-            border: none;
             background-color: #3490d1;
             border: 3px solid #3490d1;
             transition: 0.2s ease;
         }
         .cdre button:hover {
-            border: 3px solid #3490d1;
-            background-color:#eeeded;
+            background-color: #eeeded;
             color: #3490d1;
             cursor: pointer;
         }
@@ -84,58 +65,112 @@
             height: 45px;
             padding: 0 16px; 
             box-sizing: border-box;
-            background-color: #364182; /* Fond légèrement plus sombre pour faire ressortir le texte */
+            background-color: #364182;
             border: 1px solid #5362B5;
             border-radius: 8px;
-            color: #FFFFFF; /* Texte tapé en blanc pur */
+            color: #FFFFFF;
             font-size: 14px;
             transition: border-color 0.2s, box-shadow 0.2s;
         }
         .cdre input:hover {
             border: 2px solid #3490d1;
-            width: 50%;
         }
         .cdre input::placeholder {
             color: #c7c5c5;
             font-family: "Arial", sans-serif;
         }
-        .input-field:focus {
-            border-color: #38B6FF;
-            box-shadow: 0 0 0 3px rgba(56, 182, 255, 0.25);
-        }
         .text {
-            margin: 10px 0;
-            padding: 7px 0;
+            margin: 8px 0;
         }
         a {
             color: #3490d1;
         }
-        div a {
-            float: right;
-            font-size: 15px;
+        .actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
         }
     </style>
 </head>
 <body>
-    <form class="cdre">
+    <div class="cdre">
         <img src="Logo detourer.png" alt="logo">
-    <article>
-        <fieldset>
-            <h1 style="font-size: 50px;">Sign up</h1>
-            <div>
-                <label class="text">Full name:</label><br>
-                <input class="text" type="text" placeholder="Type your Name" style="width: 100%;" required><br>
-                <label class="text">Age:</label><br>
-                <input class="text" type="number" placeholder="Type your Age" style="width: 100%;" required><br>
-                <label class="text">E-mail:</label><br>
-                <input class="text" type="email" placeholder="Type your E-mail" style="width: 100%;" required><br>
-                <label class="text">Password:</label><br>
-                <input class="text" type="password" placeholder="Type your Password" style="width: 100%;" required><br>
-                <button class="text">Continue</button>
-                <a href="page garde.html">Mode visitor</a>
-            </div>
-            <p>You have already an account? <a href="sign in.html">SIGN IN</a></p>
-        </fieldset>
-    </article>
+        <article>
+            <form id="signupForm">
+                <fieldset>
+                    <h1 style="font-size: 40px; margin: 10px 0;">Sign up</h1>
+                    <div>
+                        <label class="text">Full name:</label><br>
+                        <input id="fullName" class="text" type="text" placeholder="Type your Name" required><br>
+                        
+                        <label class="text">Age:</label><br>
+                        <input id="age" class="text" type="number" placeholder="Type your Age" required><br>
+                        
+                        <label class="text">E-mail:</label><br>
+                        <input id="email" class="text" type="email" placeholder="Type your E-mail" required><br>
+                        
+                        <label class="text">Password:</label><br>
+                        <input id="password" class="text" type="password" placeholder="Type your Password (min 6 chars)" minlength="6" required><br>
+                        
+                        <div class="actions" style="margin: 15px 0 0 0;">
+                            <button type="submit">Continue</button>
+                            <a href="page garde.html" style="font-size: 15px;">Mode visitor</a>
+                        </div>
+                    </div>
+                    <p style="font-size: 14px;">You have already an account? <a href="sign in.html">SIGN IN</a></p>
+                </fieldset>
+            </form>
+        </article>
+    </div>
+
+    <!-- Script Firebase -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+        import { getAuth, createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+        import { getFirestore, doc, setDoc } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+
+        
+        const firebaseConfig = {
+            apiKey: "AIzaSyCJDajTzd_na3nMv0UlL6wob3r_G0zAFKk",
+            authDomain: "webist-e-learning.firebaseapp.com",
+            projectId: "webist-e-learning",
+            storageBucket: "webist-e-learning.firebasestorage.app",
+            messagingSenderId: "1077391605605",
+            appId: "1:1077391605605:web:06dc9bd21f4cfac379eb8c",
+            measurementId: "G-MGT79JY6EX"
+        };
+
+
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+
+        document.getElementById("signupForm").addEventListener("submit", async (e) => {
+            e.preventDefault();
+
+            const fullName = document.getElementById("fullName").value;
+            const age = document.getElementById("age").value;
+            const email = document.getElementById("email").value;
+            const password = document.getElementById("password").value;
+
+            try {
+                const userCredential = await createUserWithEmailAndPassword(auth, email, password);
+                const user = userCredential.user;
+
+                await setDoc(doc(db, "users", user.uid), {
+                    fullName: fullName,
+                    age: Number(age),
+                    email: email,
+                    createdAt: new Date()
+                });
+
+                alert("Compte créé avec succès !");
+                window.location.href = "page garde.html";
+            } catch (error) {
+                alert("Erreur : " + error.message);
+            }
+        });
+    </script>
 </body>
 </html>
