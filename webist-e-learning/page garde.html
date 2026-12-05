@@ -78,18 +78,15 @@
 
 
         .btn-webist {
-            /* display: inline-block; */
-            /* padding: 14px 34px; */
+            position: absolute;
+            left: 8.8%;
+            top: 70%;
             font-family: 'Plus Jakarta Sans', sans-serif;
             /* font-size: 16px; */
             font-weight: 600;
             color: #ffffff;
             text-decoration: none;
             border-radius: 50px; /* Donne la forme pilule arrondie */
-            position: absolute;
-            left: 8.8%;        /* Aligne le bouton exactement avec le début du texte "Master..." */
-            /* bottom: 31%; */
-            top: 59%;
             font-size: clamp(11px, 1.2vw, 16px);
             padding: clamp(8px, 1vw, 14px) clamp(18px, 2.5vw, 34px);
 
@@ -110,11 +107,15 @@
             margin: 30px 0 60px 0;
         }
         .banner img {
-            margin:30px 0 100px 0;
+            width: 100%;
+            margin: 0;
             /* box-shadow: 0 0 15px rgba(0, 0, 0, 0.336); */
             display: block;
         }
-
+        .banner {
+            position: relative; /* Ancrage indispensable pour le bouton */
+            margin: 30px 0 100px 0;
+}
 
 
         .position2 {
@@ -314,7 +315,7 @@
 </head>
 <body>
     <nav>
-        <img src="Logo detourer.png" alt="logo" width="15%">
+        <img src="Logo detourer.png" alt="logo" width="150px">
         <input type="search" placeholder="Type the name of your course here">
         <svg xmlns="http://w3.org" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <circle cx="11" cy="11" r="8"></circle>
@@ -328,7 +329,7 @@
             <a href="">Contact</a>
     </nav>
     <article class="banner">
-        <img src="banner 2.jpg" alt="banner" width="100%"><br>
+        <img src="banner 2.jpg" alt="banner" width="100%">
         <a href="#courses" class="btn-webist">Explore Courses</a>
     </article>
     <section class="position2">
@@ -342,7 +343,7 @@
             <img src="vedette trophe.jpg" alt="image vedette" width="280px">
         </article>
     </section>
-    <section class="position3">
+    <section class="position3" id="courses">
         <h3>Top courses</h3>
         <article class="sous-p3">
             <div class="course">
